@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570889103536",
+    "project_id": "fir-tutorial-1-ac31e",
+    "storage_bucket": "fir-tutorial-1-ac31e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570889103536:android:b2907947bbc921fe053375",
+        "android_client_info": {
+          "package_name": "com.example.firebase_tutorial_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxZg7jELl3eiBYRG4FsYNCtaGSLyglgNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

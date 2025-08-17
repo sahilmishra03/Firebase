@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "40277027232",
+    "project_id": "crud-operation-tutorial",
+    "storage_bucket": "crud-operation-tutorial.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40277027232:android:f3af868d2030d049229cc5",
+        "android_client_info": {
+          "package_name": "com.example.firebase_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_zAs8vi1zXz2XdRVx41_JoERUs9rSLgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
